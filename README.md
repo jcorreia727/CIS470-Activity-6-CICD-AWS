@@ -22,6 +22,7 @@ Note that Lambda  is free.
 Create a new Lambda function in your AWS account. The Lambda function name should be ***`CIS470-Activity-6`***.
 
 
+
 #### 1. In the AWS console, click **Lambda** in the navigation pane.
 
 <img src="./imgs/Lambda1.png">
